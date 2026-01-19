@@ -1,0 +1,12 @@
+@"
+streamlit
+pandas
+numpy
+matplotlib
+statsmodels
+scikit-learn
+joblib
+prophet
+plotly
+torch
+"@ | Set-Content -Encoding UTF8 requirements.txt
